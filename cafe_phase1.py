@@ -55,13 +55,13 @@ menu_items.append("iced tea")
 menu_prices.append(3.50)
 
 
-menu_items.insert("espresso")
-menu_prices.insert(3.00)
+menu_items.insert(0,"espresso")
+menu_prices.insert(0,3.00)
 
 
 
-muffinindex = menu_items.index('muffins')
-menu_items.remove('muffins')
+muffinindex = menu_items.index('muffin')
+menu_items.remove('muffin')
 del menu_prices[muffinindex]
 
 
@@ -71,21 +71,22 @@ menu_prices.pop()
 print("Discontinued: Iced Tea ($3.50)")
 print("Menu now has 5 items.")
 
-# TODO 11: Print the menu sorted alphabetically using sorted(), then print
-#          the original list to prove it did not change. Print len().
-print(menu_items.sorted())
+print(menu_items.sort())
 print(menu_items)
 
 # ---------------------------------------------------------------
 # PART 3 — Chapter 4: Working with lists
 # ---------------------------------------------------------------
 
-# TODO 12: Use a for loop with range(len(menu_items)) to print a numbered
-#          menu board like:   1. Espresso        $ 3.00
-#          Hint: f"{text:<15}" pads text to 15 characters; f"{num:>5.2f}"
+print('===== CAMPUS CAFÉ MENU =====')
+
+for i in range(len(menu_items)):
+    print(f"{i + 1}. {menu_items[i]:<15} ${menu_prices[i]:>5.2f}")
 
 # TODO 13: Print the cheapest, priciest, and average price using
 #          min(), max(), sum(), and len().
+
+
 
 # TODO 14: Use a LIST COMPREHENSION to make prices_with_tax
 #          (round each to 2 decimals). Print it.
