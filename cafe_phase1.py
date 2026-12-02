@@ -18,10 +18,13 @@ TAX_RATE = 0.0925
 #         CAFE_NAME and puts it in title case. Print "Welcome to <name>!"
 #         using an f-string.
 
+cafe_name = CAFE_NAME.strip()
+cafe_name = cafe_name.title()
 
+print(f"Welcome to {cafe_name}")
 
 # TODO 2: Print the tax rate as a percentage, e.g. "Tax rate is 9.25%."
-
+pr
 # TODO 3: Create a constant MAX_DAILY_ORDERS equal to one thousand,
 #         written with an underscore. Print it in a sentence.
 
