@@ -83,8 +83,11 @@ print('===== CAMPUS CAFÉ MENU =====')
 for i in range(len(menu_items)):
     print(f"{i + 1}. {menu_items[i]:<15} ${menu_prices[i]:>5.2f}")
 
-# TODO 13: Print the cheapest, priciest, and average price using
-#          min(), max(), sum(), and len().
+
+
+print(f"Cheapest item price:  ${min(menu_prices)}") 
+print(f"Priciest item price: ${max(menu_prices)}")
+print(f"Average item price: ${sum(menu_prices) /len(menu_prices)}")
 
 
 
