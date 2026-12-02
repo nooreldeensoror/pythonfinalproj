@@ -69,10 +69,12 @@ menu_items.pop()
 menu_prices.pop()
 
 print("Discontinued: Iced Tea ($3.50)")
+print("Menu now has 5 items.")
 
 # TODO 11: Print the menu sorted alphabetically using sorted(), then print
 #          the original list to prove it did not change. Print len().
-
+print(menu_items.sorted())
+print(menu_items)
 
 # ---------------------------------------------------------------
 # PART 3 — Chapter 4: Working with lists
