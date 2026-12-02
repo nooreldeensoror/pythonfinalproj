@@ -64,8 +64,11 @@ muffinindex = menu_items.index('muffins')
 menu_items.remove('muffins')
 del menu_prices[muffinindex]
 
-# TODO 10: pop() the last item off both lists and print
-#          "Discontinued: Iced Tea ($3.50)".
+
+menu_items.pop()
+menu_prices.pop()
+
+print("Discontinued: Iced Tea ($3.50)")
 
 # TODO 11: Print the menu sorted alphabetically using sorted(), then print
 #          the original list to prove it did not change. Print len().
