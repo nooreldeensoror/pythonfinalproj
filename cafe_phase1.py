@@ -2,8 +2,8 @@
 Campus Café — Phase 1: Menu Board & Receipt Basics
 Python Crash Course, Chapters 1–4
 
-Your name:
-Date:
+Your name: Noor Soror
+Date: 12-1-2026
 
 Complete each TODO in order. Run the file after every step!
 """
@@ -23,14 +23,15 @@ cafe_name = cafe_name.title()
 
 print(f"Welcome to {cafe_name}")
 
-# TODO 2: Print the tax rate as a percentage, e.g. "Tax rate is 9.25%."
-pr
-# TODO 3: Create a constant MAX_DAILY_ORDERS equal to one thousand,
-#         written with an underscore. Print it in a sentence.
+print(f"Today's tax rate is {100 * TAX_RATE}")
 
+MAX_DAILY_ORDERS = 1000
+
+print(f"We can serve up to {MAX_DAILY_ORDERS} orders a day.")
 # TODO 4: Use multiple assignment to set open_hour and close_hour to 7 and 19
 #         on ONE line. Print how many hours the café is open.
-
+open_hour, close_hour = 7, 19
+print(f"Open {open_hour}:00 to {close_hour}:00 ({close_hour - open_hour} hours)")
 # TODO 5: The register sends codes like "item-latte". Use removeprefix()
 #         to print just "latte".
 raw_code = "item-latte"
