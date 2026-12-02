@@ -46,8 +46,9 @@ print(f"Register code '{raw_code}' -> '{raw_code.removeprefix('item-')}' ")
 menu_items = ["latte", "drip coffee", "bagel", "muffin", "chai tea"]
 menu_prices = [4.75, 2.50, 3.25, 3.00, 4.25]   # same order as menu_items
 
-# TODO 6: Print the first and the last menu item in title case
-#         (use a negative index for the last one).
+
+print(f"First item: {menu_items[0].title()}")
+print(f"First item: {menu_items[-1].title()}")
 
 # TODO 7: append() "iced tea" ($3.50) to the end of BOTH lists.
 
