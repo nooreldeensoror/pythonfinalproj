@@ -58,8 +58,11 @@ menu_prices.append(3.50)
 menu_items.insert("espresso")
 menu_prices.insert(3.00)
 
-# TODO 9: We are out of muffins. Find its index with .index(), then
-#         remove() it from menu_items and del its price from menu_prices.
+
+
+muffinindex = menu_items.index('muffins')
+menu_items.remove('muffins')
+del menu_prices[muffinindex]
 
 # TODO 10: pop() the last item off both lists and print
 #          "Discontinued: Iced Tea ($3.50)".
