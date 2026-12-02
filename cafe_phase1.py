@@ -28,13 +28,16 @@ print(f"Today's tax rate is {100 * TAX_RATE}")
 MAX_DAILY_ORDERS = 1000
 
 print(f"We can serve up to {MAX_DAILY_ORDERS} orders a day.")
-# TODO 4: Use multiple assignment to set open_hour and close_hour to 7 and 19
-#         on ONE line. Print how many hours the café is open.
+
 open_hour, close_hour = 7, 19
+
 print(f"Open {open_hour}:00 to {close_hour}:00 ({close_hour - open_hour} hours)")
+
 # TODO 5: The register sends codes like "item-latte". Use removeprefix()
 #         to print just "latte".
 raw_code = "item-latte"
+
+print(f"Register code '{raw_code}' -> '{raw_code.removeprefix('item-')}' ")
 
 
 # ---------------------------------------------------------------
