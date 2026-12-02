@@ -50,9 +50,13 @@ menu_prices = [4.75, 2.50, 3.25, 3.00, 4.25]   # same order as menu_items
 print(f"First item: {menu_items[0].title()}")
 print(f"First item: {menu_items[-1].title()}")
 
-# TODO 7: append() "iced tea" ($3.50) to the end of BOTH lists.
 
-# TODO 8: insert() "espresso" ($3.00) at the front of BOTH lists.
+menu_items.append("iced tea")
+menu_prices.append(3.50)
+
+
+menu_items.insert("espresso")
+menu_prices.insert(3.00)
 
 # TODO 9: We are out of muffins. Find its index with .index(), then
 #         remove() it from menu_items and del its price from menu_prices.
